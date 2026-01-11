@@ -1,0 +1,24 @@
+# Deno
+.deno/
+node_modules/
+
+# Data directories
+data/documents/
+data/processed/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

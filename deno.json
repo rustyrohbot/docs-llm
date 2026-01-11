@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "build": "deno run --allow-read --allow-write --allow-net --allow-env scripts/build-embeddings.ts",
+    "dev": "deno run --allow-net --allow-read --allow-env src/server/main.ts --watch",
+    "start": "deno run --allow-net --allow-read --allow-env src/server/main.ts"
+  },
+  "imports": {
+    "@std/http": "jsr:@std/http@^1.0.0",
+    "@std/path": "jsr:@std/path@^1.0.0",
+    "@std/fs": "jsr:@std/fs@^1.0.0",
+    "pdfjs-dist": "npm:pdfjs-dist@^4.0.379"
+  }
+}
